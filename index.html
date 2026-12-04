@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Amabile Chocolates — doces artesanais feitos para virar memória." />
+  <title>Amabile Chocolates | Feito para virar memória</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header"><a class="brand" href="#inicio"><span class="brand-mark">A</span><span><strong>Amabile</strong><small>CHOCOLATES</small></span></a><button class="menu-button" aria-label="Abrir menu">☰</button><nav><a href="#inicio">Início</a><a href="#catalogo">Catálogo</a><a href="#historia">Nossa história</a><a href="#contato">Contato</a><button id="cartButton" class="cart-button">Sacola <span id="cartCount">0</span></button></nav></header>
+<main>
+<section id="inicio" class="hero"><div class="hero-copy"><p class="eyebrow">DOCES ARTESANAIS • TORRE DE PEDRA</p><h1>Feito para virar <em>memória.</em></h1><p>Chocolates delicados, presentes afetivos e sabores preparados com calma para celebrar o que importa.</p><a class="button" href="#catalogo">Conheça os sabores</a></div><div class="hero-card"><span>feito à mão</span><strong>cacau<br />& carinho</strong><small>AMABILE CHOCOLATES</small></div></section>
+<section id="catalogo" class="section"><div class="section-heading"><div><p class="eyebrow">ESCOLHA SEU MOMENTO</p><h2>Catálogo artesanal</h2></div><div class="filters"><button class="filter active" data-filter="Todos">Todos</button><button class="filter" data-filter="Trufas">Trufas</button><button class="filter" data-filter="Barras">Barras</button><button class="filter" data-filter="Presentes">Presentes</button></div></div><div class="catalog" id="catalog"></div></section>
+<section id="historia" class="story"><div class="story-photo"><span>AMABILE</span></div><div><p class="eyebrow">NOSSA HISTÓRIA</p><h2>Pequenos detalhes, grandes lembranças.</h2><p>A Amabile nasceu do desejo de transformar receitas artesanais em gestos de carinho. Cada caixa é montada com cuidado, do primeiro toque de cacau ao laço final.</p><a class="text-link" href="#contato">Faça uma encomenda →</a></div></section>
+<section id="contato" class="contact section"><div><p class="eyebrow">VAMOS CONVERSAR?</p><h2>Seu momento merece um chocolate especial.</h2><p>Conte o que você está imaginando e retornaremos com uma sugestão feita para a ocasião.</p></div><form id="contactForm"><input required name="name" placeholder="Seu nome" /><input required type="email" name="email" placeholder="Seu e-mail" /><textarea required name="message" rows="4" placeholder="Como podemos ajudar?"></textarea><button class="button" type="submit">Enviar mensagem</button><p id="formMessage" class="form-message" role="status"></p></form></section>
+</main><footer><span>© 2026 Amabile Chocolates</span><span>Projeto de Sidnei Gabriel Balbino Catabriga</span></footer><aside id="cartPanel" class="cart-panel" aria-hidden="true"><button id="closeCart" class="close">×</button><h2>Sua sacola</h2><div id="cartItems"></div><p class="total">Subtotal <strong id="cartTotal">R$ 0,00</strong></p><a class="button" href="#contato">Finalizar encomenda</a></aside><script src="script.js"></script>
+</body></n</html>
